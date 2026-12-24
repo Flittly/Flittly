@@ -5,23 +5,23 @@
   <g font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#112825">
     <text x="51" y="37" font-weight="bold" letter-spacing="2">LANGUAGES</text>
     <text x="456" y="36" text-anchor="end" font-size="14" fill="#365f53">BY BYTES</text>
-    <text x="24" y="88">TypeScript</text>
+    <text x="24" y="88">Java</text>
     <rect x="176" y="77" width="208.00" height="9" fill="#ec4611"/>
-    <text x="456" y="88" text-anchor="end">43.3%</text>
-    <text x="24" y="118">JavaScript</text>
-    <rect x="176" y="107" width="96.89" height="9" fill="#365f53"/>
-    <text x="456" y="118" text-anchor="end">20.2%</text>
-    <text x="24" y="148">Python</text>
-    <rect x="176" y="137" width="74.50" height="9" fill="#365f53"/>
-    <text x="456" y="148" text-anchor="end">15.5%</text>
-    <text x="24" y="178">Java</text>
-    <rect x="176" y="167" width="72.67" height="9" fill="#365f53"/>
-    <text x="456" y="178" text-anchor="end">15.1%</text>
+    <text x="456" y="88" text-anchor="end">33.5%</text>
+    <text x="24" y="118">TypeScript</text>
+    <rect x="176" y="107" width="187.49" height="9" fill="#365f53"/>
+    <text x="456" y="118" text-anchor="end">30.2%</text>
+    <text x="24" y="148">JavaScript</text>
+    <rect x="176" y="137" width="125.50" height="9" fill="#365f53"/>
+    <text x="456" y="148" text-anchor="end">20.2%</text>
+    <text x="24" y="178">Python</text>
+    <rect x="176" y="167" width="52.22" height="9" fill="#365f53"/>
+    <text x="456" y="178" text-anchor="end">8.4%</text>
     <text x="24" y="208">CSS</text>
-    <rect x="176" y="197" width="24.00" height="9" fill="#365f53"/>
-    <text x="456" y="208" text-anchor="end">5.0%</text>
+    <rect x="176" y="197" width="36.95" height="9" fill="#365f53"/>
+    <text x="456" y="208" text-anchor="end">6.0%</text>
     <text x="24" y="238">Other</text>
-    <rect x="176" y="227" width="3.88" height="9" fill="#365f53"/>
-    <text x="456" y="238" text-anchor="end">0.8%</text>
+    <rect x="176" y="227" width="10.49" height="9" fill="#365f53"/>
+    <text x="456" y="238" text-anchor="end">1.7%</text>
   </g>
 </svg>
