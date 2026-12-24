@@ -1,149 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Flittly Profile Hero Banner - Light">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="300" viewBox="0 0 960 300" role="img" aria-label="Flittly — Cartography and Code">
   <defs>
-    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="55%" stop-color="#F6FAFF"/>
-      <stop offset="100%" stop-color="#EEF6FF"/>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" stroke="#347767" opacity=".23" fill="none"/>
+      <path d="M0 4V0H4M56 0H60V4M0 56V60H4M56 60H60V56" stroke="#347767" opacity=".65" fill="none"/>
+    </pattern>
+    <path id="ridge" d="M-300 182C-311 130 -229 102 -232 58S-275 -5 -240 -42S-141 -24 -116 -85S-68 -181 -12 -167S38 -120 98 -124S145 -192 216 -167S219 -78 248 -44S333 -12 311 44S193 75 168 132S149 209 98 203S37 113 -28 129S-105 235 -169 201S-286 245 -300 182Z"/>
+    <linearGradient id="fade">
+      <stop offset=".28" stop-color="#f4f2e5"/>
+      <stop offset=".55" stop-color="#f4f2e5" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="auroraCyanL" cx="78%" cy="32%" r="48%">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.16"/>
-      <stop offset="52%" stop-color="#6366F1" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="auroraTealL" cx="88%" cy="76%" r="36%">
-      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="nameGradL" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284C7"/>
-      <stop offset="52%" stop-color="#0D9488"/>
-      <stop offset="100%" stop-color="#4F46E5"/>
-    </linearGradient>
-    <linearGradient id="lineGradL" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284C7"/>
-      <stop offset="55%" stop-color="#0D9488"/>
-      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.15"/>
-    </linearGradient>
-    <linearGradient id="contourStrokeL" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.32"/>
-      <stop offset="50%" stop-color="#0D9488" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.26"/>
-    </linearGradient>
-    <linearGradient id="mottoFillL" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#F1F7FF" stop-opacity="0.88"/>
-    </linearGradient>
-    <clipPath id="cardClipL">
-      <rect x="1" y="1" width="898" height="278" rx="18"/>
-    </clipPath>
+    <path id="trail" d="M433 320L467 257 512 244 541 192 596 188 634 155 680 136 726 69 783 83 832 39 891 47 938 -12"/>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .signal { animation: pulse 3s ease-out infinite }
+        @keyframes pulse { from { stroke-width: 0; opacity: .85 } to { stroke-width: 34; opacity: 0 } }
+      }
+    </style>
   </defs>
-
-  <style>
-    .sans {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif;
-    }
-    .mono {
-      font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, monospace;
-    }
-    @keyframes pulseDot {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(0.86); }
-    }
-    @keyframes floatSlow {
-      0%, 100% { opacity: 0.9; }
-      50% { opacity: 0.45; }
-    }
-    .pulse {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: pulseDot 2.6s ease-in-out infinite;
-    }
-    .nodeGlow {
-      animation: floatSlow 3.4s ease-in-out infinite;
-    }
-  </style>
-
-  <!-- Card Background & Clipped Decorative Layer -->
-  <g clip-path="url(#cardClipL)">
-    <rect x="1" y="1" width="898" height="278" fill="url(#bgLight)"/>
-    <rect x="1" y="1" width="898" height="278" fill="url(#auroraCyanL)"/>
-    <rect x="1" y="1" width="898" height="278" fill="url(#auroraTealL)"/>
-
-    <!-- Subtle GIS Graticule Grid (Right Half) -->
-    <g stroke="#0284C7" stroke-opacity="0.06" stroke-width="1">
-      <line x1="560" y1="0" x2="560" y2="280"/>
-      <line x1="640" y1="0" x2="640" y2="280"/>
-      <line x1="720" y1="0" x2="720" y2="280"/>
-      <line x1="800" y1="0" x2="800" y2="280"/>
-      <line x1="520" y1="70" x2="900" y2="70"/>
-      <line x1="520" y1="140" x2="900" y2="140"/>
-      <line x1="520" y1="210" x2="900" y2="210"/>
-    </g>
-
-    <!-- GIS Topographic Contour Rings -->
-    <g fill="none" stroke="url(#contourStrokeL)" stroke-width="1.2" transform="translate(0, 14)">
-      <path d="M 600 135 C 615 45, 725 18, 815 46 C 895 72, 922 155, 868 212 C 815 268, 690 264, 632 216 C 594 184, 591 168, 600 135 Z" opacity="0.55"/>
-      <path d="M 634 134 C 646 66, 732 45, 804 68 C 868 88, 888 152, 844 196 C 802 238, 704 234, 660 198 C 630 173, 627 160, 634 134 Z" opacity="0.68"/>
-      <path d="M 668 133 C 678 86, 740 70, 794 88 C 840 104, 855 148, 822 180 C 792 208, 720 206, 686 180 C 665 164, 662 152, 668 133 Z" opacity="0.8"/>
-      <path d="M 702 132 C 710 105, 750 96, 782 108 C 810 119, 820 144, 798 164 C 779 181, 734 180, 714 163 C 700 151, 698 144, 702 132 Z" opacity="0.92"/>
-      <path d="M 734 133 C 740 120, 760 117, 774 124 C 786 130, 789 142, 778 150 C 768 157, 746 156, 738 148 C 732 142, 731 138, 734 133 Z" opacity="1"/>
-    </g>
-
-    <!-- Spatial-AI Agent Constellation Nodes -->
-    <g stroke="#0284C7" stroke-opacity="0.32" stroke-width="1.1" stroke-dasharray="3 3" transform="translate(0, 14)">
-      <line x1="654" y1="88" x2="756" y2="136"/>
-      <line x1="756" y1="136" x2="836" y2="86"/>
-      <line x1="756" y1="136" x2="818" y2="178"/>
-      <line x1="654" y1="88" x2="686" y2="174"/>
-      <line x1="686" y1="174" x2="756" y2="136"/>
-    </g>
-    <g transform="translate(0, 14)">
-      <circle cx="756" cy="136" r="5" fill="#0D9488" class="pulse"/>
-      <circle cx="654" cy="88" r="3.5" fill="#0284C7" class="nodeGlow"/>
-      <circle cx="836" cy="86" r="3.5" fill="#4F46E5"/>
-      <circle cx="818" cy="178" r="3.5" fill="#0284C7" class="nodeGlow"/>
-      <circle cx="686" cy="174" r="3" fill="#0D9488"/>
-    </g>
-
-    <!-- Top-Right Coordinate Watermark -->
-    <text x="858" y="38" text-anchor="end" class="mono" font-size="11" fill="#64748B" letter-spacing="0.8">32°N · 118°E · NANJING, CN</text>
-
-    <!-- Top Eyebrow Pill -->
-    <rect x="42" y="28" width="234" height="26" rx="13" fill="#EBF5FF" stroke="#BFDBFE" stroke-width="1"/>
-    <circle cx="58" cy="41" r="4" fill="#10B981" class="pulse"/>
-    <text x="70" y="45" class="mono" font-size="11.5" font-weight="600" fill="#0369A1" letter-spacing="0.7">GIS × AI · FULL-STACK DEV</text>
-
-    <!-- Hero Title -->
-    <text x="42" y="102" class="sans" font-size="38" font-weight="800" fill="#0F172A" letter-spacing="-0.6">
-      Hi, I'm <tspan fill="url(#nameGradL)">Flittly</tspan>
-    </text>
-    <!-- Crisp Four-Point Star Accent beside Title -->
-    <path d="M 314 76 L 317.2 84.8 L 326 88 L 317.2 91.2 L 314 100 L 310.8 91.2 L 302 88 L 310.8 84.8 Z" fill="#0284C7" opacity="0.9"/>
-    <path d="M 334 70 L 335.5 74.5 L 340 76 L 335.5 77.5 L 334 82 L 332.5 77.5 L 328 76 L 332.5 74.5 Z" fill="#0D9488" opacity="0.8"/>
-
-    <!-- Bilingual Subtitle & Academic Role -->
-    <text x="42" y="138" class="sans" font-size="15.5" font-weight="600" fill="#1E293B">
-      Java Backend &amp; AI Application Developer · Full-Stack Engineer
-    </text>
-    <text x="42" y="164" class="sans" font-size="13.5" font-weight="500" fill="#475569">
-      南京师范大学 · 地图学与地理信息系统 在读研究生  ·  M.S. in Cartography &amp; GIS @ NNU
-    </text>
-
-    <!-- Accent Hairline Divider -->
-    <rect x="42" y="184" width="110" height="3" rx="1.5" fill="url(#lineGradL)"/>
-
-    <!-- Motto Glass Card -->
-    <rect x="42" y="206" width="816" height="44" rx="12" fill="url(#mottoFillL)" stroke="#CBD5E1" stroke-width="1"/>
-    <path d="M 65 219 L 67.3 225.7 L 74 228 L 67.3 230.3 L 65 237 L 62.7 230.3 L 56 228 L 62.7 225.7 Z" fill="#F59E0B"/>
-    <text x="84" y="233" class="sans" font-size="14" font-weight="700" fill="#0F172A">
-      永远相信美好的事情即将发生！
-      <tspan fill="#94A3B8" font-weight="400">  ·  </tspan>
-      <tspan fill="#475569" font-size="13" font-weight="500">Always believe that something wonderful is about to happen!</tspan>
-    </text>
-    <rect x="748" y="217" width="94" height="22" rx="11" fill="#EBF5FF" stroke="#BFDBFE" stroke-width="1"/>
-    <text x="795" y="231.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#0369A1" letter-spacing="0.5">KEEP CODING</text>
+  <rect width="960" height="300" fill="#f4f2e5"/>
+  <rect width="960" height="300" fill="url(#grid)"/>
+  <g stroke="#347767" fill="none">
+    <use xlink:href="#ridge" transform="translate(684.172 133.644) rotate(-11.586) scale(0.046)" stroke-width="18.48" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(683.344 134.288) rotate(-11.172) scale(0.092)" stroke-width="9.24" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(682.516 134.932) rotate(-10.758) scale(0.138)" stroke-width="12.32" opacity="0.85"/>
+    <use xlink:href="#ridge" transform="translate(681.688 135.576) rotate(-10.344) scale(0.184)" stroke-width="4.62" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(680.86 136.22) rotate(-9.93) scale(0.230)" stroke-width="3.70" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(680.032 136.864) rotate(-9.516) scale(0.276)" stroke-width="3.08" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(679.204 137.508) rotate(-9.102) scale(0.322)" stroke-width="2.64" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(678.376 138.152) rotate(-8.688) scale(0.368)" stroke-width="4.62" opacity="0.85"/>
+    <use xlink:href="#ridge" transform="translate(677.548 138.796) rotate(-8.274000000000001) scale(0.414)" stroke-width="2.05" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(676.72 139.44) rotate(-7.86) scale(0.460)" stroke-width="1.85" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(675.892 140.084) rotate(-7.446) scale(0.506)" stroke-width="1.68" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(675.064 140.728) rotate(-7.032) scale(0.552)" stroke-width="1.54" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(674.236 141.372) rotate(-6.618) scale(0.598)" stroke-width="2.84" opacity="0.85"/>
+    <use xlink:href="#ridge" transform="translate(673.408 142.016) rotate(-6.204) scale(0.644)" stroke-width="1.32" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(672.58 142.66) rotate(-5.790000000000001) scale(0.690)" stroke-width="1.23" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(671.752 143.304) rotate(-5.376) scale(0.736)" stroke-width="1.15" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(670.924 143.948) rotate(-4.962) scale(0.782)" stroke-width="1.09" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(670.096 144.59199999999998) rotate(-4.548) scale(0.828)" stroke-width="2.05" opacity="0.85"/>
+    <use xlink:href="#ridge" transform="translate(669.268 145.236) rotate(-4.134) scale(0.874)" stroke-width="0.97" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(668.44 145.88) rotate(-3.7200000000000006) scale(0.920)" stroke-width="0.92" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(667.612 146.524) rotate(-3.306000000000001) scale(0.966)" stroke-width="0.88" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(666.784 147.168) rotate(-2.8919999999999995) scale(1.012)" stroke-width="0.84" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(665.956 147.812) rotate(-2.4779999999999998) scale(1.058)" stroke-width="1.61" opacity="0.85"/>
+    <use xlink:href="#ridge" transform="translate(665.128 148.456) rotate(-2.064) scale(1.104)" stroke-width="0.77" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(664.3 149.1) rotate(-1.6500000000000004) scale(1.150)" stroke-width="0.74" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(663.472 149.744) rotate(-1.2360000000000007) scale(1.196)" stroke-width="0.71" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(662.644 150.388) rotate(-0.8219999999999992) scale(1.242)" stroke-width="0.68" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(661.816 151.032) rotate(-0.4079999999999995) scale(1.288)" stroke-width="1.32" opacity="0.85"/>
+    <use xlink:href="#ridge" transform="translate(660.988 151.676) rotate(0.006000000000000227) scale(1.334)" stroke-width="0.64" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(660.16 152.32) rotate(0.41999999999999815) scale(1.380)" stroke-width="0.62" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(659.332 152.964) rotate(0.8339999999999996) scale(1.426)" stroke-width="0.60" opacity="0.56"/>
+    <use xlink:href="#ridge" transform="translate(658.504 153.608) rotate(1.2479999999999993) scale(1.472)" stroke-width="0.58" opacity="0.56"/>
   </g>
-
-  <!-- Crisp Outer Border -->
-  <rect x="1" y="1" width="898" height="278" rx="18" fill="none" stroke="#D5E3F3" stroke-width="1.2"/>
+  <rect width="960" height="300" fill="url(#fade)"/>
+  <g fill="none" stroke-linejoin="round">
+    <use xlink:href="#trail" stroke="#f4f2e5" stroke-width="9"/>
+    <use xlink:href="#trail" stroke="#ec4611" stroke-width="5"/>
+    <g fill="#f4f2e5" stroke="#ec4611" stroke-width="4">
+      <circle cx="541" cy="192" r="6"/>
+      <circle cx="783" cy="83" r="6"/>
+      <circle class="signal" cx="680" cy="136" r="18"/>
+      <circle cx="680" cy="136" r="14"/>
+    </g>
+    <circle cx="680" cy="136" r="6" fill="#ec4611"/>
+  </g>
+  <g font-family="Consolas, 'Courier New', monospace" font-weight="bold" font-size="16" fill="#365f53">
+    <path fill="#ec4611" d="M44 48L54 29 64 48 54 44Z"/>
+    <text x="76" y="45" letter-spacing="2">NANJING / CN</text>
+    <text x="45" y="265" letter-spacing="2.5">CARTOGRAPHY &amp; CODE</text>
+  </g>
+  <g transform="translate(44 81) skewX(-7)" fill="#112825">
+    <path d="M14 0H102V24H43V46H93V70H43V115H14ZM110 0H137V115H110ZM147 33H174V115H147Z"/>
+    <circle cx="160.5" cy="12" r="14" fill="#ec4611"/>
+    <path id="t" d="M192 11H219V33H236V54H219V84Q219 96 236 92V114Q192 123 192 90V54H181V33H192Z"/>
+    <use xlink:href="#t" x="60"/>
+    <path d="M305 0H332V115H305ZM337 33H366L383 85 398 33H426L394 121Q385 151 344 144V123Q368 127 369 114Z"/>
+  </g>
 </svg>
