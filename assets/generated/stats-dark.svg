@@ -35,50 +35,50 @@
       <rect width="124" height="68" rx="11" fill="#152036" stroke="#253552" stroke-width="1"/>
       <rect x="0" y="12" width="3" height="24" rx="1.5" fill="#FBBF24"/>
       <text x="12" y="24" class="sans" font-size="10.5" font-weight="600" fill="#94A3B8">Total Stars</text>
-      <text x="12" y="47" class="mono" font-size="19" font-weight="700" fill="#F8FAFC">--</text>
+      <text x="12" y="47" class="mono" font-size="19" font-weight="700" fill="#F8FAFC">17</text>
       <text x="12" y="61" class="sans" font-size="10" fill="#8B9BB4">收获星标</text>
     </g>
     <g transform="translate(158, 66)">
       <rect width="124" height="68" rx="11" fill="#152036" stroke="#253552" stroke-width="1"/>
       <rect x="0" y="12" width="3" height="24" rx="1.5" fill="#34D399"/>
       <text x="12" y="24" class="sans" font-size="10.5" font-weight="600" fill="#94A3B8">Yearly Contribs</text>
-      <text x="12" y="47" class="mono" font-size="19" font-weight="700" fill="#F8FAFC">--</text>
+      <text x="12" y="47" class="mono" font-size="19" font-weight="700" fill="#F8FAFC">809</text>
       <text x="12" y="61" class="sans" font-size="10" fill="#8B9BB4">近一年贡献</text>
     </g>
     <g transform="translate(294, 66)">
       <rect width="124" height="68" rx="11" fill="#152036" stroke="#253552" stroke-width="1"/>
       <rect x="0" y="12" width="3" height="24" rx="1.5" fill="#A78BFA"/>
       <text x="12" y="24" class="sans" font-size="10.5" font-weight="600" fill="#94A3B8">Pull Requests</text>
-      <text x="12" y="47" class="mono" font-size="19" font-weight="700" fill="#F8FAFC">--</text>
+      <text x="12" y="47" class="mono" font-size="19" font-weight="700" fill="#F8FAFC">49</text>
       <text x="12" y="61" class="sans" font-size="10" fill="#8B9BB4">合并请求</text>
     </g>
     <g transform="translate(22, 146)">
       <rect width="124" height="68" rx="11" fill="#152036" stroke="#253552" stroke-width="1"/>
       <rect x="0" y="12" width="3" height="24" rx="1.5" fill="#38BDF8"/>
       <text x="12" y="24" class="sans" font-size="10.5" font-weight="600" fill="#94A3B8">Owned Repos</text>
-      <text x="12" y="47" class="mono" font-size="19" font-weight="700" fill="#F8FAFC">--</text>
+      <text x="12" y="47" class="mono" font-size="19" font-weight="700" fill="#F8FAFC">18</text>
       <text x="12" y="61" class="sans" font-size="10" fill="#8B9BB4">原创仓库</text>
     </g>
     <g transform="translate(158, 146)">
       <rect width="124" height="68" rx="11" fill="#152036" stroke="#253552" stroke-width="1"/>
       <rect x="0" y="12" width="3" height="24" rx="1.5" fill="#FB7185"/>
       <text x="12" y="24" class="sans" font-size="10.5" font-weight="600" fill="#94A3B8">Best Streak</text>
-      <text x="12" y="47" class="mono" font-size="19" font-weight="700" fill="#F8FAFC">--</text>
+      <text x="12" y="47" class="mono" font-size="19" font-weight="700" fill="#F8FAFC">13d</text>
       <text x="12" y="61" class="sans" font-size="10" fill="#8B9BB4">最长连续</text>
     </g>
     <g transform="translate(294, 146)">
       <rect width="124" height="68" rx="11" fill="#152036" stroke="#253552" stroke-width="1"/>
       <rect x="0" y="12" width="3" height="24" rx="1.5" fill="#2DD4BF"/>
       <text x="12" y="24" class="sans" font-size="10.5" font-weight="600" fill="#94A3B8">Followers</text>
-      <text x="12" y="47" class="mono" font-size="19" font-weight="700" fill="#F8FAFC">--</text>
+      <text x="12" y="47" class="mono" font-size="19" font-weight="700" fill="#F8FAFC">2</text>
       <text x="12" y="61" class="sans" font-size="10" fill="#8B9BB4">关注者</text>
     </g>
 
     <!-- Footer Status -->
     <line x1="22" y1="221" x2="418" y2="221" stroke="#253552" stroke-width="1"/>
     <circle cx="27" cy="236" r="3" fill="#34D399"/>
-    <text x="36" y="239.5" class="mono" font-size="10" fill="#8B9BB4">Waiting for first GitHub Actions sync...</text>
-    <text x="418" y="239.5" text-anchor="end" class="mono" font-size="10" font-weight="600" fill="#93C5FD">AUTO-SYNC</text>
+    <text x="36" y="239.5" class="mono" font-size="10" fill="#8B9BB4">Updated 2026-12-24 15:06 UTC+8</text>
+    <text x="418" y="239.5" text-anchor="end" class="mono" font-size="10" font-weight="600" fill="#93C5FD">Current Streak: 2d</text>
   </g>
   <rect x="1" y="1" width="438" height="250" rx="16" fill="none" stroke="#24324B" stroke-width="1.2"/>
 </svg>
