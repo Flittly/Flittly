@@ -9,10 +9,10 @@
 
 ### 我做的项目
 
-- **[RiverGuard AI](https://github.com/Flittly/riverguard-ai-platform)**　为长江重点岸段做的崩岸监测预警智能体。
+- **Geoplay**
+- **[OpenCamera](https://github.com/Flittly/opencamera)**　按预算挑机身、配镜头，追踪淘宝和京东的价格变化。
 - **[China Thematic Map](https://github.com/Flittly/china-thematic-map)**　试试说“把南京、苏州和无锡标成橙色”，让它帮你画一张中国专题地图。
-- **[GeoExplorer](https://github.com/Flittly/geoexplorer)**　把地理知识做成小游戏和 AR 体验。
-- **[Spring AI Alibaba](https://github.com/Flittly/springaialibaba-flittly)**　系列教程的配套源码，每章一个 Maven 模块，共 18 章。
+- **bank-warinng-system**
 
 [浏览全部仓库 ↗](https://github.com/Flittly?tab=repositories)
 
