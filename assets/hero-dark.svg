@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Flittly Profile Hero Banner - Dark">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#11192E"/>
+      <stop offset="100%" stop-color="#0E172A"/>
+    </linearGradient>
+    <radialGradient id="auroraCyan" cx="78%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.26"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraTeal" cx="88%" cy="76%" r="36%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="52%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="contourStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="mottoFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#17233B" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#131D33" stop-opacity="0.78"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="278" rx="18"/>
+    </clipPath>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, monospace;
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.86); }
+    }
+    @keyframes floatSlow {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 0.4; }
+    }
+    .pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseDot 2.6s ease-in-out infinite;
+    }
+    .nodeGlow {
+      animation: floatSlow 3.4s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Card Background & Clipped Decorative Layer -->
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="898" height="278" fill="url(#bgDark)"/>
+    <rect x="1" y="1" width="898" height="278" fill="url(#auroraCyan)"/>
+    <rect x="1" y="1" width="898" height="278" fill="url(#auroraTeal)"/>
+
+    <!-- Subtle GIS Graticule Grid (Right Half) -->
+    <g stroke="#38BDF8" stroke-opacity="0.06" stroke-width="1">
+      <line x1="560" y1="0" x2="560" y2="280"/>
+      <line x1="640" y1="0" x2="640" y2="280"/>
+      <line x1="720" y1="0" x2="720" y2="280"/>
+      <line x1="800" y1="0" x2="800" y2="280"/>
+      <line x1="520" y1="70" x2="900" y2="70"/>
+      <line x1="520" y1="140" x2="900" y2="140"/>
+      <line x1="520" y1="210" x2="900" y2="210"/>
+    </g>
+
+    <!-- GIS Topographic Contour Rings (Cartography & Spatial Motif) -->
+    <g fill="none" stroke="url(#contourStroke)" stroke-width="1.2" transform="translate(0, 14)">
+      <path d="M 600 135 C 615 45, 725 18, 815 46 C 895 72, 922 155, 868 212 C 815 268, 690 264, 632 216 C 594 184, 591 168, 600 135 Z" opacity="0.55"/>
+      <path d="M 634 134 C 646 66, 732 45, 804 68 C 868 88, 888 152, 844 196 C 802 238, 704 234, 660 198 C 630 173, 627 160, 634 134 Z" opacity="0.65"/>
+      <path d="M 668 133 C 678 86, 740 70, 794 88 C 840 104, 855 148, 822 180 C 792 208, 720 206, 686 180 C 665 164, 662 152, 668 133 Z" opacity="0.78"/>
+      <path d="M 702 132 C 710 105, 750 96, 782 108 C 810 119, 820 144, 798 164 C 779 181, 734 180, 714 163 C 700 151, 698 144, 702 132 Z" opacity="0.9"/>
+      <path d="M 734 133 C 740 120, 760 117, 774 124 C 786 130, 789 142, 778 150 C 768 157, 746 156, 738 148 C 732 142, 731 138, 734 133 Z" opacity="1"/>
+    </g>
+
+    <!-- Spatial-AI Agent Constellation Nodes & Connections -->
+    <g stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.1" stroke-dasharray="3 3" transform="translate(0, 14)">
+      <line x1="654" y1="88" x2="756" y2="136"/>
+      <line x1="756" y1="136" x2="836" y2="86"/>
+      <line x1="756" y1="136" x2="818" y2="178"/>
+      <line x1="654" y1="88" x2="686" y2="174"/>
+      <line x1="686" y1="174" x2="756" y2="136"/>
+    </g>
+    <g filter="url(#softGlow)" transform="translate(0, 14)">
+      <circle cx="756" cy="136" r="5" fill="#2DD4BF" class="pulse"/>
+      <circle cx="654" cy="88" r="3.5" fill="#38BDF8" class="nodeGlow"/>
+      <circle cx="836" cy="86" r="3.5" fill="#818CF8"/>
+      <circle cx="818" cy="178" r="3.5" fill="#38BDF8" class="nodeGlow"/>
+      <circle cx="686" cy="174" r="3" fill="#2DD4BF"/>
+    </g>
+
+    <!-- Top-Right Coordinate Watermark -->
+    <text x="858" y="38" text-anchor="end" class="mono" font-size="11" fill="#64748B" letter-spacing="0.8">32°N · 118°E · NANJING, CN</text>
+
+    <!-- Top Eyebrow Pill -->
+    <rect x="42" y="28" width="234" height="26" rx="13" fill="#162238" stroke="#2A3B59" stroke-width="1"/>
+    <circle cx="58" cy="41" r="4" fill="#34D399" class="pulse"/>
+    <text x="70" y="45" class="mono" font-size="11.5" font-weight="600" fill="#93C5FD" letter-spacing="0.7">GIS × AI · FULL-STACK DEV</text>
+
+    <!-- Hero Title -->
+    <text x="42" y="102" class="sans" font-size="38" font-weight="800" fill="#F8FAFC" letter-spacing="-0.6">
+      Hi, I'm <tspan fill="url(#nameGrad)">Flittly</tspan>
+    </text>
+    <!-- Crisp Four-Point Star Accent beside Title -->
+    <path d="M 314 76 L 317.2 84.8 L 326 88 L 317.2 91.2 L 314 100 L 310.8 91.2 L 302 88 L 310.8 84.8 Z" fill="#38BDF8" opacity="0.92"/>
+    <path d="M 334 70 L 335.5 74.5 L 340 76 L 335.5 77.5 L 334 82 L 332.5 77.5 L 328 76 L 332.5 74.5 Z" fill="#2DD4BF" opacity="0.8"/>
+
+    <!-- Bilingual Subtitle & Academic Role -->
+    <text x="42" y="138" class="sans" font-size="15.5" font-weight="600" fill="#E2E8F0">
+      Java Backend &amp; AI Application Developer · Full-Stack Engineer
+    </text>
+    <text x="42" y="164" class="sans" font-size="13.5" font-weight="500" fill="#94A3B8">
+      南京师范大学 · 地图学与地理信息系统 在读研究生  ·  M.S. in Cartography &amp; GIS @ NNU
+    </text>
+
+    <!-- Accent Hairline Divider -->
+    <rect x="42" y="184" width="110" height="3" rx="1.5" fill="url(#lineGrad)"/>
+
+    <!-- Motto Glass Card -->
+    <rect x="42" y="206" width="816" height="44" rx="12" fill="url(#mottoFill)" stroke="#263652" stroke-width="1"/>
+    <!-- Left Star Icon inside Motto Pill -->
+    <path d="M 65 219 L 67.3 225.7 L 74 228 L 67.3 230.3 L 65 237 L 62.7 230.3 L 56 228 L 62.7 225.7 Z" fill="#FBBF24"/>
+    <text x="84" y="233" class="sans" font-size="14" font-weight="700" fill="#F1F5F9">
+      永远相信美好的事情即将发生！
+      <tspan fill="#475569" font-weight="400">  ·  </tspan>
+      <tspan fill="#CBD5E1" font-size="13" font-weight="500">Always believe that something wonderful is about to happen!</tspan>
+    </text>
+    <rect x="748" y="217" width="94" height="22" rx="11" fill="#1E2D4A" stroke="#2F4468" stroke-width="1"/>
+    <text x="795" y="231.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#7DD3FC" letter-spacing="0.5">KEEP CODING</text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="898" height="278" rx="18" fill="none" stroke="#24324B" stroke-width="1.2"/>
+</svg>

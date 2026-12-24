@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="252" viewBox="0 0 440 252" role="img" aria-label="Top Languages - light">
+  <defs>
+    <linearGradient id="lg_light_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F7FAFF"/>
+      <stop offset="100%" stop-color="#EEF5FF"/>
+    </linearGradient>
+    <radialGradient id="lg_light_glow" cx="15%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="lg_light_clip">
+      <rect x="1" y="1" width="438" height="250" rx="16"/>
+    </clipPath>
+    <clipPath id="lg_light_barclip">
+      <rect x="22" y="66" width="396" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#lg_light_clip)">
+    <rect x="1" y="1" width="438" height="250" fill="url(#lg_light_bg)"/>
+    <rect x="1" y="1" width="438" height="250" fill="url(#lg_light_glow)"/>
+
+    <!-- Header -->
+    <circle cx="30" cy="31" r="4.5" fill="#7C3AED"/>
+    <text x="42" y="36" class="sans" font-size="15" font-weight="700" fill="#0F172A">Top Languages</text>
+    <text x="166" y="35.5" class="sans" font-size="11.5" font-weight="500" fill="#64748B">· 常用语言分布</text>
+
+    <rect x="334" y="19" width="84" height="22" rx="11" fill="#EBF5FF" stroke="#BFDBFE" stroke-width="1"/>
+    <text x="376" y="33.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#0369A1">BY BYTES</text>
+
+    <!-- Segmented Distribution Bar -->
+    <rect x="22" y="66" width="396" height="10" rx="5" fill="#E2E8F0"/>
+    <g clip-path="url(#lg_light_barclip)">
+      <rect x="22" y="66" width="396" height="10" fill="#E2E8F0"/>
+    </g>
+
+    <!-- Language Breakdown -->
+    <rect x="22" y="96" width="396" height="106" rx="12" fill="#FFFFFF" stroke="#DCE6F2" stroke-width="1"/>
+    <text x="220" y="142" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#1E293B">Waiting for first GitHub Actions sync...</text>
+    <text x="220" y="166" text-anchor="middle" class="sans" font-size="11.5" fill="#64748B">推送到 GitHub 后 Actions 将自动同步真实语言分布</text>
+
+    <!-- Footer Status -->
+    <line x1="22" y1="221" x2="418" y2="221" stroke="#DCE6F2" stroke-width="1"/>
+    <circle cx="27" cy="236" r="3" fill="#0D9488"/>
+    <text x="36" y="239.5" class="mono" font-size="10" fill="#64748B">GitHub Actions · Daily Scheduled Sync</text>
+    <text x="418" y="239.5" text-anchor="end" class="mono" font-size="10" font-weight="600" fill="#0369A1">READY</text>
+  </g>
+  <rect x="1" y="1" width="438" height="250" rx="16" fill="none" stroke="#D5E3F3" stroke-width="1.2"/>
+</svg>

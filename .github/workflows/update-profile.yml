@@ -1,0 +1,88 @@
+name: Update Profile Visuals
+
+on:
+  # Run daily at 02:00 UTC+8 (18:00 UTC)
+  schedule:
+    - cron: "0 18 * * *"
+  # Allow manual trigger from the GitHub Actions tab anytime
+  workflow_dispatch:
+  # Run immediately after pushing profile/script changes (ignores generated SVG commits)
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/generated/**"
+      - "profile-3d-contrib/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-visuals
+  cancel-in-progress: true
+
+jobs:
+  update-visuals:
+    name: Generate & Commit Local Profile SVGs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate GitHub Overview & Top Languages SVGs (Light & Dark)
+        env:
+          # Works out of the box with built-in GITHUB_TOKEN (public stats).
+          # Optional: add a PAT secret named METRICS_TOKEN to also include private repo contributions.
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/generate_stats.py --output-dir assets/generated
+
+      - name: Generate Contribution Snake SVGs (Light & Dark)
+        continue-on-error: true
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/generated/snake-light.svg
+            assets/generated/snake-dark.svg?palette=github-dark
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Generate 3D Contribution Terrain SVGs (Light & Dark)
+        continue-on-error: true
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Collect Light & Dark 3D Contribution SVGs
+        shell: bash
+        run: |
+          mkdir -p assets/generated
+          if [ -f profile-3d-contrib/profile-green-animate.svg ]; then
+            cp profile-3d-contrib/profile-green-animate.svg assets/generated/contrib-3d-light.svg
+          fi
+          if [ -f profile-3d-contrib/profile-night-green.svg ]; then
+            cp profile-3d-contrib/profile-night-green.svg assets/generated/contrib-3d-dark.svg
+          fi
+          rm -rf profile-3d-contrib
+
+      - name: Commit & Push Updated SVGs
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(profile): auto-update generated stats & visual SVGs [skip ci]"
+            git push
+          else
+            echo "No visual changes detected; skipping commit."
+          fi
