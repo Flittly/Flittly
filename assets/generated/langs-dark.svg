@@ -1,99 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="252" viewBox="0 0 440 252" role="img" aria-label="Top Languages - dark">
-  <defs>
-    <linearGradient id="lg_dark_bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="55%" stop-color="#11192E"/>
-      <stop offset="100%" stop-color="#0E172A"/>
-    </linearGradient>
-    <radialGradient id="lg_dark_glow" cx="15%" cy="15%" r="55%">
-      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="lg_dark_clip">
-      <rect x="1" y="1" width="438" height="250" rx="16"/>
-    </clipPath>
-    <clipPath id="lg_dark_barclip">
-      <rect x="22" y="66" width="396" height="10" rx="5"/>
-    </clipPath>
-  </defs>
-  <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; }
-  </style>
-
-  <g clip-path="url(#lg_dark_clip)">
-    <rect x="1" y="1" width="438" height="250" fill="url(#lg_dark_bg)"/>
-    <rect x="1" y="1" width="438" height="250" fill="url(#lg_dark_glow)"/>
-
-    <!-- Header -->
-    <circle cx="30" cy="31" r="4.5" fill="#A78BFA"/>
-    <text x="42" y="36" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Top Languages</text>
-    <text x="166" y="35.5" class="sans" font-size="11.5" font-weight="500" fill="#94A3B8">· 常用语言分布</text>
-
-    <rect x="334" y="19" width="84" height="22" rx="11" fill="#162238" stroke="#2A3B59" stroke-width="1"/>
-    <text x="376" y="33.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#93C5FD">BY BYTES</text>
-
-    <!-- Segmented Distribution Bar -->
-    <rect x="22" y="66" width="396" height="10" rx="5" fill="#1E293B"/>
-    <g clip-path="url(#lg_dark_barclip)">
-      <rect x="22.00" y="66" width="171.62" height="10" fill="#3178c6"/><rect x="193.62" y="66" width="79.95" height="10" fill="#f1e05a"/><rect x="273.56" y="66" width="61.47" height="10" fill="#3572A5"/><rect x="335.03" y="66" width="59.96" height="10" fill="#b07219"/><rect x="394.99" y="66" width="19.81" height="10" fill="#663399"/><rect x="414.80" y="66" width="3.20" height="10" fill="#94A3B8"/>
-    </g>
-
-    <!-- Language Breakdown -->
-    <g transform="translate(22, 94)">
-      <rect width="190" height="31" rx="8" fill="#152036" stroke="#253552" stroke-width="1"/>
-      <circle cx="13" cy="12" r="4" fill="#3178c6"/>
-      <text x="23" y="15.5" class="sans" font-size="11.5" font-weight="600" fill="#E2E8F0">TypeScript</text>
-      <text x="180" y="15.5" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">43.3%</text>
-      <rect x="10" y="22" width="170" height="3.5" rx="1.75" fill="#1E293B"/>
-      <rect x="10" y="22" width="73.7" height="3.5" rx="1.75" fill="#3178c6"/>
-    </g>
-    <g transform="translate(228, 94)">
-      <rect width="190" height="31" rx="8" fill="#152036" stroke="#253552" stroke-width="1"/>
-      <circle cx="13" cy="12" r="4" fill="#f1e05a"/>
-      <text x="23" y="15.5" class="sans" font-size="11.5" font-weight="600" fill="#E2E8F0">JavaScript</text>
-      <text x="180" y="15.5" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">20.2%</text>
-      <rect x="10" y="22" width="170" height="3.5" rx="1.75" fill="#1E293B"/>
-      <rect x="10" y="22" width="34.3" height="3.5" rx="1.75" fill="#f1e05a"/>
-    </g>
-    <g transform="translate(22, 131)">
-      <rect width="190" height="31" rx="8" fill="#152036" stroke="#253552" stroke-width="1"/>
-      <circle cx="13" cy="12" r="4" fill="#3572A5"/>
-      <text x="23" y="15.5" class="sans" font-size="11.5" font-weight="600" fill="#E2E8F0">Python</text>
-      <text x="180" y="15.5" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">15.5%</text>
-      <rect x="10" y="22" width="170" height="3.5" rx="1.75" fill="#1E293B"/>
-      <rect x="10" y="22" width="26.4" height="3.5" rx="1.75" fill="#3572A5"/>
-    </g>
-    <g transform="translate(228, 131)">
-      <rect width="190" height="31" rx="8" fill="#152036" stroke="#253552" stroke-width="1"/>
-      <circle cx="13" cy="12" r="4" fill="#b07219"/>
-      <text x="23" y="15.5" class="sans" font-size="11.5" font-weight="600" fill="#E2E8F0">Java</text>
-      <text x="180" y="15.5" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">15.1%</text>
-      <rect x="10" y="22" width="170" height="3.5" rx="1.75" fill="#1E293B"/>
-      <rect x="10" y="22" width="25.7" height="3.5" rx="1.75" fill="#b07219"/>
-    </g>
-    <g transform="translate(22, 168)">
-      <rect width="190" height="31" rx="8" fill="#152036" stroke="#253552" stroke-width="1"/>
-      <circle cx="13" cy="12" r="4" fill="#663399"/>
-      <text x="23" y="15.5" class="sans" font-size="11.5" font-weight="600" fill="#E2E8F0">CSS</text>
-      <text x="180" y="15.5" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">5.0%</text>
-      <rect x="10" y="22" width="170" height="3.5" rx="1.75" fill="#1E293B"/>
-      <rect x="10" y="22" width="8.5" height="3.5" rx="1.75" fill="#663399"/>
-    </g>
-    <g transform="translate(228, 168)">
-      <rect width="190" height="31" rx="8" fill="#152036" stroke="#253552" stroke-width="1"/>
-      <circle cx="13" cy="12" r="4" fill="#94A3B8"/>
-      <text x="23" y="15.5" class="sans" font-size="11.5" font-weight="600" fill="#E2E8F0">Other</text>
-      <text x="180" y="15.5" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">0.8%</text>
-      <rect x="10" y="22" width="170" height="3.5" rx="1.75" fill="#1E293B"/>
-      <rect x="10" y="22" width="4.0" height="3.5" rx="1.75" fill="#94A3B8"/>
-    </g>
-
-    <!-- Footer Status -->
-    <line x1="22" y1="221" x2="418" y2="221" stroke="#253552" stroke-width="1"/>
-    <circle cx="27" cy="236" r="3" fill="#2DD4BF"/>
-    <text x="36" y="239.5" class="mono" font-size="10" fill="#8B9BB4">Auto-generated from owned non-fork repos</text>
-    <text x="418" y="239.5" text-anchor="end" class="mono" font-size="10" font-weight="600" fill="#93C5FD">18 Repos</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" role="img" aria-label="LANGUAGES">
+  <rect width="480" height="260" fill="#101c1c"/>
+  <path d="M24 38L32 22L40 38L32 35Z" fill="#ff6334"/>
+  <path d="M24 55H456M24 51V59M456 51V59" stroke="#a4c8b9" opacity=".55"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#f6f5df">
+    <text x="51" y="37" font-weight="bold" letter-spacing="2">LANGUAGES</text>
+    <text x="456" y="36" text-anchor="end" font-size="14" fill="#a4c8b9">BY BYTES</text>
+    <text x="24" y="88">TypeScript</text>
+    <rect x="176" y="77" width="208.00" height="9" fill="#ff6334"/>
+    <text x="456" y="88" text-anchor="end">43.3%</text>
+    <text x="24" y="118">JavaScript</text>
+    <rect x="176" y="107" width="97.03" height="9" fill="#a4c8b9"/>
+    <text x="456" y="118" text-anchor="end">20.2%</text>
+    <text x="24" y="148">Python</text>
+    <rect x="176" y="137" width="74.46" height="9" fill="#a4c8b9"/>
+    <text x="456" y="148" text-anchor="end">15.5%</text>
+    <text x="24" y="178">Java</text>
+    <rect x="176" y="167" width="72.54" height="9" fill="#a4c8b9"/>
+    <text x="456" y="178" text-anchor="end">15.1%</text>
+    <text x="24" y="208">CSS</text>
+    <rect x="176" y="197" width="24.02" height="9" fill="#a4c8b9"/>
+    <text x="456" y="208" text-anchor="end">5.0%</text>
+    <text x="24" y="238">Other</text>
+    <rect x="176" y="227" width="3.84" height="9" fill="#a4c8b9"/>
+    <text x="456" y="238" text-anchor="end">0.8%</text>
   </g>
-  <rect x="1" y="1" width="438" height="250" rx="16" fill="none" stroke="#24324B" stroke-width="1.2"/>
 </svg>
