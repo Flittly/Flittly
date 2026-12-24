@@ -9,7 +9,7 @@
 
 ### 我做的项目
 
-- **Geoplay**
+- **[eduplay](https://github.com/Flittly/eduplay)**　奇偶瓜肥教育平台，包含教师端、管理后台和桌面应用。
 - **[OpenCamera](https://github.com/Flittly/opencamera)**　按预算挑机身、配镜头，追踪淘宝和京东的价格变化。
 - **[China Thematic Map](https://github.com/Flittly/china-thematic-map)**　试试说“把南京、苏州和无锡标成橙色”，让它帮你画一张中国专题地图。
 - **bank-warinng-system**
