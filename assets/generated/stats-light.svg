@@ -4,8 +4,8 @@
   <path d="M24 55H456M24 51V59M456 51V59" stroke="#365f53" opacity=".55"/>
   <g font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#112825">
     <text x="51" y="37" font-weight="bold" letter-spacing="2">GITHUB</text>
-    <text x="456" y="36" text-anchor="end" font-size="14" fill="#365f53">2026-12-25</text>
-    <text x="22" y="117" font-family="Arial, sans-serif" font-size="60" font-weight="900" font-style="italic">800</text>
+    <text x="456" y="36" text-anchor="end" font-size="14" fill="#365f53">2026-12-26</text>
+    <text x="22" y="117" font-family="Arial, sans-serif" font-size="60" font-weight="900" font-style="italic">802</text>
     <text x="456" y="112" text-anchor="end">Contributions / year</text>
     <path d="M24 132H456" stroke="#365f53" opacity=".3"/>
     <text x="24" y="166" font-size="26" font-weight="bold">12</text>
@@ -16,7 +16,7 @@
     <text x="324" y="184" fill="#365f53" font-size="15">Pull requests</text>
     <text x="24" y="221" font-size="26" font-weight="bold">2</text>
     <text x="24" y="239" fill="#365f53" font-size="15">Followers</text>
-    <text x="174" y="221" font-size="26" font-weight="bold">2d</text>
+    <text x="174" y="221" font-size="26" font-weight="bold">3d</text>
     <text x="174" y="239" fill="#365f53" font-size="15">Streak</text>
     <text x="324" y="221" font-size="26" font-weight="bold">13d</text>
     <text x="324" y="239" fill="#365f53" font-size="15">Best streak</text>
